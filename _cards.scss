@@ -1,0 +1,36 @@
+SCSS
+// Estilos para la tarjeta financiera aplicando BEM (Block, Element)
+.finance-card {
+    background-color: $color-white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    transition: transform 0.3s ease;
+
+    // Efecto hover de ejemplo
+    &:hover {
+        transform: translateY(-5px);
+    }
+
+    // Elemento: Icono (__icon)
+    &__icon {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+    }
+
+    // Elemento: Título (__title)
+    &__title {
+        font-size: 1.25rem;
+        color: $color-dark;
+        margin-bottom: 0.5rem;
+        font-family: $font-main;
+    }
+
+    // Elemento: Descripción (__description)
+    &__description {
+        font-size: 0.95rem;
+        color: #7f8c8d;
+        line-height: 1.5;
+    }
+}

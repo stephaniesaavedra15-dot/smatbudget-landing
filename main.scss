@@ -1,0 +1,10 @@
+SCSS
+// Importamos todos los parciales (SASS los unificará en un solo CSS)
+@import 'abstracts/variables';
+@import 'abstracts/mixins';
+@import 'base/reset';
+@import 'base/base';
+@import 'components/buttons';
+@import 'components/cards';
+Bash
+git branch -M main
